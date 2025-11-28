@@ -1,0 +1,7 @@
+[package]
+name = "helloworld"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+ldap3 = { version = "0.12.1", features = ["ntlm"] }
